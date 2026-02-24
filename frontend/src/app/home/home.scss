@@ -1214,6 +1214,93 @@
     min-height: 300px;
     padding: 30px 20px;
   }
+  
+  /* Edge Details */
+  .edge-details-section {
+    padding: 40px 0 60px;
+  }
+  
+  /* Architecture Section */
+  .architecture-section {
+    padding: 60px 0;
+  }
+  
+  .architecture-heading {
+    font-size: 32px;
+    text-align: center;
+  }
+  
+  .architecture-content {
+    text-align: center;
+  }
+  
+  .architecture-illustration-placeholder {
+    min-height: 300px;
+    padding: 40px 20px;
+    margin-top: 32px;
+  }
+  
+  /* Industries Section */
+  .industries-section {
+    padding: 60px 0;
+  }
+  
+  .industries-heading {
+    font-size: 32px;
+  }
+  
+  .industry-badges {
+    flex-direction: column;
+    
+    .industry-badge {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+  
+  .industry-card {
+    margin-bottom: 16px;
+  }
+  
+  /* Outcomes Section */
+  .outcomes-section {
+    padding: 60px 0;
+  }
+  
+  .outcomes-card {
+    min-height: auto;
+    padding: 32px 24px;
+    margin-bottom: 32px;
+  }
+  
+  .outcomes-card-heading {
+    font-size: 28px;
+  }
+  
+  .outcomes-content {
+    padding-left: 0;
+    min-height: auto;
+  }
+  
+  .btn-outcomes {
+    width: 100%;
+  }
+  
+  /* Footer */
+  .footer {
+    padding: 40px 0 24px;
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+  
+  .footer-legal {
+    flex-direction: column;
+    gap: 12px;
+  }
 }
 
 /* Desktop Large (≥1440px) */
